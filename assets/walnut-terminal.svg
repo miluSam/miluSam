@@ -53,7 +53,7 @@
     <text x="22" y="206" fill="#fbbf24">❯</text>
     <text x="38" y="206" fill="#f8fafc" font-weight="bold">gh oss-sec --status</text>
     <text x="38" y="227" fill="#fda4af">[✓] Shipped: google/osv-scanner v2.8.1 (#3396)</text>
-    <text x="38" y="247" fill="#7dd3fc">[⚡] Active:  osv-scalibr · oss-rebuild · gemini-security</text>
+    <text x="38" y="247" fill="#7dd3fc">[⚡] 7 PRs:   adk-go · osv-scalibr · oss-rebuild · gemini-sec</text>
 
     <text x="22" y="276" fill="#fbbf24">❯</text>
     <text x="38" y="276" fill="#38bdf8">./guard_peace.sh --mode=non-lethal</text>
