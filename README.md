@@ -44,7 +44,6 @@
 | [`gemini-cli-extensions/security`](https://github.com/gemini-cli-extensions/security) | **[#185](https://github.com/gemini-cli-extensions/security/pull/185)** | `fix(mcp-server)`: cross-platform Windows build pipeline & `poc.test.ts` path normalization | ![PR](https://img.shields.io/badge/OPEN_PR-CI_PASS-E11D48?style=flat-square&labelColor=0F172A) |
 | [`gemini-cli-extensions/security`](https://github.com/gemini-cli-extensions/security) | **[#186](https://github.com/gemini-cli-extensions/security/pull/186)** | `feat(skills)`: Prototype Pollution vulnerability audit workflow & MCP patch knowledge base | ![PR](https://img.shields.io/badge/OPEN_PR-CI_PASS-0284C7?style=flat-square&labelColor=0F172A) |
 | [`google/osv-scanner`](https://github.com/google/osv-scanner) | **[#3405](https://github.com/google/osv-scanner/issues/3405)** | CVSS overall score calculation drops valid sibling scores on partial parse error | ![Triaged](https://img.shields.io/badge/TRIAGED-ASSIGNED-F59E0B?style=flat-square&labelColor=0F172A) |
-| [`google/osv-scanner`](https://github.com/google/osv-scanner) | **[#3415](https://github.com/google/osv-scanner/issues/3415)** | SPDX license tokenizer fails on valid tab/newline whitespace (`\t`, `\n`, `\r\n`) | ![Issue](https://img.shields.io/badge/ISSUE-FIX_READY-38BDF8?style=flat-square&labelColor=0F172A) |
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
 
