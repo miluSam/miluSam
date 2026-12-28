@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 236" width="440" height="236">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f1d32"/>
+    </linearGradient>
+    <linearGradient id="ogTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="234" rx="18" fill="url(#ogBg)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="18" y="1" width="404" height="3.5" rx="2" fill="url(#ogTop)"/>
+
+  <circle cx="26" cy="27" r="4.5" fill="#38bdf8"/>
+  <text x="38" y="31" fill="#7dd3fc" font-family="Consolas, monospace" font-size="12" font-weight="bold">MISSION LOG // ACTIVE PATCHES</text>
+  <text x="418" y="31" text-anchor="end" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">UPSTREAM</text>
+
+  <g font-family="Consolas, 'JetBrains Mono', monospace" font-size="11.5">
+    <circle cx="26" cy="58" r="3.5" fill="#10b981"/>
+    <text x="38" y="62" fill="#34d399" font-weight="bold">osv-scanner #3396</text>
+    <text x="172" y="62" fill="#cbd5e1">Shipped in v2.8.1 (exclude regex)</text>
+
+    <circle cx="26" cy="84" r="3.5" fill="#f43f5e"/>
+    <text x="38" y="88" fill="#fda4af" font-weight="bold">adk-go #3121</text>
+    <text x="172" y="88" fill="#cbd5e1">Aggregate streamed OTel outputs</text>
+
+    <circle cx="26" cy="110" r="3.5" fill="#f43f5e"/>
+    <text x="38" y="114" fill="#fda4af" font-weight="bold">adk-go #3237</text>
+    <text x="172" y="114" fill="#cbd5e1">Normalize Windows CRLF embeds</text>
+
+    <circle cx="26" cy="136" r="3.5" fill="#10b981"/>
+    <text x="38" y="140" fill="#a7f3d0" font-weight="bold">scalibr #2806/07</text>
+    <text x="172" y="140" fill="#cbd5e1">osrelease panic &amp; SPDX parens</text>
+
+    <circle cx="26" cy="162" r="3.5" fill="#38bdf8"/>
+    <text x="38" y="166" fill="#7dd3fc" font-weight="bold">rebuild #2137/38</text>
+    <text x="172" y="166" fill="#cbd5e1">Debian PGP &amp; JAR UTF-8 wrap</text>
+
+    <circle cx="26" cy="188" r="3.5" fill="#f59e0b"/>
+    <text x="38" y="192" fill="#fde047" font-weight="bold">security #185/86</text>
+    <text x="172" y="192" fill="#cbd5e1">Win build &amp; Prototype Pollution</text>
+
+    <circle cx="26" cy="214" r="3.5" fill="#c084fc"/>
+    <text x="38" y="218" fill="#d8b4fe" font-weight="bold">scanner #3405</text>
+    <text x="172" y="218" fill="#cbd5e1">CVSS parse error (maintainer owned)</text>
+  </g>
+</svg>

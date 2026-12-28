@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 232" width="440" height="232">
+  <defs>
+    <linearGradient id="scBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#130d1e"/>
+      <stop offset="100%" stop-color="#221024"/>
+    </linearGradient>
+    <linearGradient id="scBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="438" height="230" rx="18" fill="url(#scBg)" stroke="#881337" stroke-width="1.5"/>
+  <rect x="18" y="1" width="404" height="3.5" rx="2" fill="url(#scBar)"/>
+
+  <circle cx="26" cy="28" r="5" fill="#f43f5e"/>
+  <text x="40" y="32" fill="#fda4af" font-family="Consolas, monospace" font-size="12" font-weight="bold">CHISATO SPECIAL // AI INFERENCE &amp; AGENTS</text>
+
+  <text x="22" y="64" fill="#ffffff" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="18.5" font-weight="bold">大模型推理优化与智能体引擎</text>
+
+  <g font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="13" fill="#e2e8f0">
+    <circle cx="27" cy="90" r="3" fill="#fb7185"/>
+    <text x="38" y="94">单卡 256K：1×RTX 4090 跑通 35B MoE（23.9GB 显存）</text>
+    <circle cx="27" cy="117" r="3" fill="#fb7185"/>
+    <text x="38" y="121">混合 4/8-bit 量化 + 投机采样（GPQA Diamond 82.5%）</text>
+    <circle cx="27" cy="144" r="3" fill="#fb7185"/>
+    <text x="38" y="148">生产级 MCP Server + 状态机约束输出（解析失败率 &lt;5%）</text>
+  </g>
+
+  <rect x="22" y="170" width="396" height="5" rx="2.5" fill="#3b1228"/>
+  <rect x="22" y="170" width="356" height="5" rx="2.5" fill="url(#scBar)"/>
+
+  <g font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#ffe4e6">
+    <rect x="22" y="190" width="76" height="23" rx="11.5" fill="#4c0519" stroke="#f43f5e"/>
+    <text x="60" y="205" text-anchor="middle">llama.cpp</text>
+    <rect x="106" y="190" width="78" height="23" rx="11.5" fill="#4c0519" stroke="#f43f5e"/>
+    <text x="145" y="205" text-anchor="middle">CUDA 12.8</text>
+    <rect x="192" y="190" width="68" height="23" rx="11.5" fill="#4c0519" stroke="#f43f5e"/>
+    <text x="226" y="205" text-anchor="middle">PyTorch</text>
+    <rect x="268" y="190" width="52" height="23" rx="11.5" fill="#4c0519" stroke="#f43f5e"/>
+    <text x="294" y="205" text-anchor="middle">MCP</text>
+    <rect x="328" y="190" width="90" height="23" rx="11.5" fill="#4c0519" stroke="#f43f5e"/>
+    <text x="373" y="205" text-anchor="middle">Rust / Tauri</text>
+  </g>
+</svg>

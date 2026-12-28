@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 236" width="440" height="236">
+  <defs>
+    <linearGradient id="otBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#19132a"/>
+    </linearGradient>
+    <linearGradient id="otTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <style>
+      .barPulse { animation: bp 3s ease-in-out infinite; }
+      @keyframes bp { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="234" rx="18" fill="url(#otBg)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="18" y="1" width="404" height="3.5" rx="2" fill="url(#otTop)"/>
+
+  <circle cx="26" cy="27" r="4.5" fill="#10b981"/>
+  <text x="38" y="31" fill="#a7f3d0" font-family="Consolas, monospace" font-size="12" font-weight="bold">DA // GOOGLE OSS TELEMETRY</text>
+  <text x="418" y="31" text-anchor="end" fill="#fb7185" font-family="Consolas, monospace" font-size="11" font-weight="bold">CLA VERIFIED ✓</text>
+
+  <!-- 3 KPI tiles -->
+  <rect x="20" y="46" width="126" height="62" rx="12" fill="#111c33" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="83" y="76" text-anchor="middle" fill="#34d399" font-family="'Segoe UI', sans-serif" font-size="26" font-weight="bold">v2.8.1</text>
+  <text x="83" y="97" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">SHIPPED ISSUE</text>
+
+  <rect x="157" y="46" width="126" height="62" rx="12" fill="#111c33" stroke="#f43f5e" stroke-opacity="0.5"/>
+  <text x="220" y="76" text-anchor="middle" fill="#fb7185" font-family="'Segoe UI', sans-serif" font-size="26" font-weight="bold">8 PRs</text>
+  <text x="220" y="97" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">ALL CHECKS PASS</text>
+
+  <rect x="294" y="46" width="126" height="62" rx="12" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="357" y="76" text-anchor="middle" fill="#38bdf8" font-family="'Segoe UI', sans-serif" font-size="26" font-weight="bold">5 Repos</text>
+  <text x="357" y="97" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="11">GOOGLE ECOSYSTEM</text>
+
+  <!-- Animated repo coverage bars -->
+  <g font-family="Consolas, monospace" font-size="11.5">
+    <text x="22" y="132" fill="#e2e8f0">google/adk-go</text>
+    <text x="418" y="132" text-anchor="end" fill="#fb7185">#3121 · #3237</text>
+    <rect x="22" y="138" width="396" height="7" rx="3.5" fill="#1e293b"/>
+    <rect class="barPulse" x="22" y="138" width="396" height="7" rx="3.5" fill="#f43f5e"/>
+
+    <text x="22" y="162" fill="#e2e8f0">google/osv-scalibr</text>
+    <text x="418" y="162" text-anchor="end" fill="#34d399">#2806 · #2807 (14/14 CI)</text>
+    <rect x="22" y="168" width="396" height="7" rx="3.5" fill="#1e293b"/>
+    <rect class="barPulse" x="22" y="168" width="396" height="7" rx="3.5" fill="#10b981"/>
+
+    <text x="22" y="192" fill="#e2e8f0">google/oss-rebuild</text>
+    <text x="418" y="192" text-anchor="end" fill="#38bdf8">#2137 · #2138</text>
+    <rect x="22" y="198" width="396" height="7" rx="3.5" fill="#1e293b"/>
+    <rect class="barPulse" x="22" y="198" width="396" height="7" rx="3.5" fill="#38bdf8"/>
+
+    <text x="22" y="222" fill="#cbd5e1">gemini-cli-extensions/security: <tspan fill="#fde047">#185 · #186</tspan>  |  osv-scanner: <tspan fill="#34d399">#3396</tspan></text>
+  </g>
+</svg>

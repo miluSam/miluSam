@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 112" width="880" height="112">
+  <defs>
+    <linearGradient id="fWave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#f43f5e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.58"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect x="0" y="0" width="880" height="112" rx="18"/></clipPath>
+    <style>
+      .w1 { animation: waveMove1 7s ease-in-out infinite alternate; }
+      .w2 { animation: waveMove2 9s ease-in-out infinite alternate; }
+      @keyframes waveMove1 { 0% { transform: translateX(0px); } 100% { transform: translateX(-60px); } }
+      @keyframes waveMove2 { 0% { transform: translateX(-50px); } 100% { transform: translateX(15px); } }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="880" height="112" rx="18" fill="#0b1120"/>
+  <g clip-path="url(#fClip)">
+    <path class="w2" d="M-80 62 Q 60 22, 220 58 T 520 54 T 820 58 T 1040 50 L 1040 120 L -80 120 Z" fill="url(#fWave2)"/>
+    <path class="w1" d="M-40 74 Q 110 38, 280 72 T 600 66 T 920 74 T 1080 64 L 1080 120 L -40 120 Z" fill="url(#fWave1)"/>
+  </g>
+  <text x="440" y="44" text-anchor="middle" fill="#f8fafc" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="16" font-weight="bold">「さかな〜 🐟  ·  ちんあなご〜」</text>
+  <text x="440" y="74" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12.5">Boang Zhao (miluSam)  ·  Café LycoReco  ·  Crafted with Go, Rust &amp; Midnight Coffee</text>
+  <rect x="1" y="1" width="878" height="110" rx="18" fill="none" stroke="#334155" stroke-width="1.2"/>
+</svg>
