@@ -3,20 +3,12 @@
 <!-- Real Three.js WebGL 3D Animated Hero Banner (Auto-Plays on GitHub Desktop & Mobile!) -->
 <img src="./assets/lycoris-3d-hero.webp" alt="miluSam — Boang Zhao · Three.js 3D Lycoris Recoil Hero" width="100%" />
 
-<!-- Clickable Live Interactive Three.js 3D Cyber-Space Portal -->
-<a href="https://milusam.github.io" target="_blank">
-  <img src="./assets/launch-3d-banner.svg" alt="Enter Live Interactive Three.js 3D Portfolio" width="100%" />
-</a>
-
-<!-- Animated Cyber Telemetry Marquee -->
-<img src="./assets/lycoris-marquee.svg" alt="DA.SEC-NODE Live Telemetry" width="100%" />
-
 <br/>
 
 <!-- Cohesive Auto-Wrapping Badge Bar (Responsive on Mobile & Desktop) -->
 <p align="center">
-  <a href="https://github.com/miluSam">
-    <img src="https://img.shields.io/badge/CAFÉ_LYCORECO-DA_SECURITY_NODE-E11D48?style=flat-square&labelColor=0F172A" alt="Cafe LycoReco" />
+  <a href="https://milusam.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-milusam.github.io-E11D48?style=flat-square&labelColor=0F172A" alt="Portfolio Website" />
   </a>
   <a href="https://cla.developers.google.com/">
     <img src="https://img.shields.io/badge/GOOGLE_CLA-SIGNED_%26_VERIFIED-0284C7?style=flat-square&logo=google&logoColor=38BDF8&labelColor=0F172A" alt="Google CLA" />
